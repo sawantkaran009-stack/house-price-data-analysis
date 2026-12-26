@@ -1,0 +1,5 @@
+Houses sold: 21,613; median price: USD 450,000
+Strongest correlations with price: sqft_living (0.70), grade (0.67), sqft_above (0.61)
+Waterfront median price is 3.1 times non-waterfront
+Top model features: grade, sqft_living, lat
+Best model: Random Forest (R2 0.85, mean absolute error USD 73,212)
